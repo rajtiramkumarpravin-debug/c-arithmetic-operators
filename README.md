@@ -48,3 +48,9 @@ Shortcuts for performing arithmetic operations and updating variables:
 1. **Clone the repository:**
    ```bash
    git clone https://github.com/rajtiramkumarpravin-debug/c-arithmetic-operators.git
+
+
+c-programming • arithmetic-operators • c-operators • c-tutorial • c-examples • c-beginner • modulus-operator • augmented-assignment • increment-decrement • c-basics
+
+#CProgramming #CLanguage #CodingForBeginners #LearnToCode #ArithmeticOperators #GitHub #ProgrammingTutorial #SoftwareDevelopment
+   
